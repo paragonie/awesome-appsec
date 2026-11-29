@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "Destiny SBOM & EU CRA Auditor",
+    "remark": "Client-side browser validator for CycloneDX 1.6 and package manifests checking EU Cyber Resilience Act Art. 13/14 readiness, pinned versions, hashes, and copyleft SPDX flags offline without server uploads.",
+    "url": "https://nandai.org/tools/sbom-cra-auditor"
+}
