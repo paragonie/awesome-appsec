@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "xdefend",
+    "remark": "In-app request guard for Node.js (Express, Connect, node:http) and Cloudflare Workers. Checks each request against attack signatures inside the request (SSRF, secret-file probes) and can observe or block. No dependencies and no network code. Apache-2.0.",
+    "url": "https://github.com/xtarwall/xdefend"
+}
