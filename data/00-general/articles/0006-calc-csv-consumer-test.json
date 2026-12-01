@@ -1,0 +1,7 @@
+{
+    "date": "2026-12-01",
+    "free": true,
+    "name": "One bounded LibreOffice Calc result: CSV formula evaluation",
+    "remark": "Reproducible headless Calc 7.4.7.2 experiment comparing a formula-enabled control, apostrophe-prefixed CSV export and import-mode controls. Includes ODS cell evidence and one CSV save/reopen; results are limited to one harmless formula, one Calc version and the documented import/export settings.",
+    "url": "https://github.com/vicatnight/migration-gate-free/tree/41a5fc6528d41cab3f7be030a5b16a8d90a6a182/csv-export-notes/calc"
+}
