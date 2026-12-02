@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "OSV Supply Chain Vulnerabilities MCP",
+    "remark": "Open-source Model Context Protocol server querying Google OSV.dev for package vulnerabilities, batch dependency audits, git commit lookups, and fixed version upgrades.",
+    "url": "https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp"
+}
