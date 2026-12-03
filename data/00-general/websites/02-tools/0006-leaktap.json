@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "leaktap",
+    "remark": "Open-source offline Rust CLI that audits local AI coding logs, SQLite databases, MCP configs, and plugins for leaked secrets or risky hooks, scrubs logs in place, and watches live CLI and MCP sessions without root certificates.",
+    "url": "https://github.com/vssinghh/leaktap"
+}
