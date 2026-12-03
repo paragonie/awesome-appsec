@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "The Infosiast Offline JWT & OAuth Security Inspector",
+    "remark": "Browser-local JWS/JWE debugger and native Web Crypto (HS256/384/512, RS256/384/512, PS256, ES256/384) verifier with RFC 8725 vulnerability checks (alg:none, kid traversal, jku/x5u SSRF, broad OAuth scopes) and zero network uploads.",
+    "url": "https://theinfosiast.com/jwt-oauth-token-security-inspector/"
+}
