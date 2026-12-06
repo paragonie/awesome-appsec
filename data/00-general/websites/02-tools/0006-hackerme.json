@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "HackerMe",
+    "remark": "Free website security scanner that includes a security headers check, SSL/TLS, port scanning, known CVEs and exposed sensitive files.",
+    "url": "https://hackerme.ai/"
+}
