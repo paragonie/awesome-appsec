@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "Agent Primitives (ap)",
+    "remark": "Zero-dependency Rust static analysis CLI and 37-tool MCP server with native Tree-sitter AST inspection across 9 languages (Python, TypeScript, JavaScript, Rust, Go, C, C++20, Solidity, Vyper), 4-axis C/C++ systems and smart-contract attack-surface scanning, and SQLite FTS5 log compression.",
+    "url": "https://github.com/xgbtxy/ap"
+}
