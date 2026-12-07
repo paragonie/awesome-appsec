@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "podfreeze",
+    "remark": "Client-side Podfile.lock supply-chain exposure scanner and MIT-licensed CLI identifying iOS CocoaPods dependencies pinned to read-only trunk that can no longer receive CVE security updates after the December 2026 trunk freeze.",
+    "url": "https://ntoledo319.github.io/podfreeze/check.html"
+}
