@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "MCP Ops Security Benchmark Feed",
+    "remark": "Daily auto-updating open benchmark and observatory (JSON, CSV, RSS, llms.txt) tracking Official MCP Registry transport adoption, authentication posture, and DevSecOps ecosystem security signals.",
+    "url": "https://pabloian92.github.io/mcp-ops-benchmark-feed/"
+}
